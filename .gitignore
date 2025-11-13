@@ -1,0 +1,19 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Кэши тестов
+.pytest_cache/
+.coverage
+
+# Логи
+*.log
+
